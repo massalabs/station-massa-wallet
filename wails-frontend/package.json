@@ -28,7 +28,7 @@
     "react-icons": "^4.8.0",
     "react-number-format": "^5.3.1",
     "react-router-dom": "^6.11.1",
-    "viem": "^2.9.25",
+    "viem": "^2.58.10",
     "zustand": "^4.3.8"
   },
   "devDependencies": {
